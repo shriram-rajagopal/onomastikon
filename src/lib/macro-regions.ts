@@ -76,6 +76,7 @@ export const MACRO_REGION_OF: Record<string, string[]> = {
   kairouan: ['north-africa'],
   maghreb: ['north-africa'],
   memphis: ['north-africa'],
+  meroe: ['north-africa'],
   nile: ['north-africa'],
   'red-sea': ['north-africa', 'arabia'],
   // Anatolia (the straits and Thrace shelve here, the ancient Pontic framing;

@@ -208,6 +208,7 @@ export const ENTITY_GEO: Record<string, EntityGeo> = {
   jerusalem: { kind: 'city', label: 'Jerusalem', points: [[35.23, 31.78]] },
   knossos: { kind: 'city', label: 'Knossos', points: [[25.16, 35.30]] },
   memphis: { kind: 'city', label: 'Memphis', points: [[31.25, 29.85]] },
+  meroe: { kind: 'city', label: 'Meroë', points: [[33.75, 16.94]] },
   miletus: { kind: 'city', label: 'Miletus', points: [[27.28, 37.53]] },
   mycenae: { kind: 'city', label: 'Mycenae', points: [[22.76, 37.73]] },
   neapolis: { kind: 'city', label: 'Neapolis', points: [[14.27, 40.84]] },

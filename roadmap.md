@@ -201,7 +201,7 @@ Target: by end of summer 2026, before junior-year application work intensifies.
 - [ ] Punt
 
 ### Cities
-- [ ] Meroë
+- [x] Meroë — built 2026-11-27 (city, −750 to 350; 6 forms: Egyptian *Mjrwjwꜣt*, Greek *Meróē* and Josephus's disputed *Sabá*, Latin *Meroe*, Byzantine Greek *Meróē* (Zonaras), Medieval Latin *Meroe* (Bede); new family meroe). Gaps: the Meroitic endonym *Medewi* (language still held; spelling known only secondhand from Rilly & de Voogt 2012 p. 118), Demotic *Mrw* (the CDD PDF is not text-extractable), Coptic ⲡⲉⲣⲟⲩⲉ (unsourced), and the Ptolemaic-tradition forms in Arabic, Syriac, and Armenian.
 - [ ] Tenochtitlán
 - [ ] Tikal
 - [ ] Cuzco

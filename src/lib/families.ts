@@ -706,6 +706,10 @@ export const FAMILIES: Record<string, { display: string; note?: string }> = {
     display: 'The Aithiopia line',
     note: 'The Greek description of the peoples beyond Egypt, the burnt-faced by the ancients\' own etymology, which the Septuagint and the Vulgate wrote for the land of Kush and which later crossed the Red Sea to Aksum.',
   },
+  meroe: {
+    display: 'The Meroë family',
+    note: 'The royal city\'s Meroitic name, read Medewi, as its neighbors heard it: Egyptian hieroglyphic spellings with r for the Meroitic d, Greek Meróē, and the Latin and Byzantine forms that carried the Greek word through the Middle Ages.',
+  },
   aksum: {
     display: 'The Aksum family',
     note: 'The name of the highland capital extended to its kingdom: the Auxōmîtai of the Greek sailors, the ʾks¹mn of the Sabaean inscriptions, and the ʾAksum of the kings\' own titles.',
