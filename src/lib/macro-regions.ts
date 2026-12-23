@@ -51,6 +51,7 @@ export const MACRO_REGION_OF: Record<string, string[]> = {
   medina: ['arabia'],
   dilmun: ['arabia'],
   magan: ['arabia'],
+  saba: ['arabia'],
   'persian-gulf': ['arabia', 'mesopotamia', 'iran-caucasus'],
   // The Levant
   canaan: ['levant'],
@@ -76,6 +77,8 @@ export const MACRO_REGION_OF: Record<string, string[]> = {
   kairouan: ['north-africa'],
   maghreb: ['north-africa'],
   memphis: ['north-africa'],
+  kush: ['north-africa'],
+  aksum: ['north-africa'],
   meroe: ['north-africa'],
   nile: ['north-africa'],
   'red-sea': ['north-africa', 'arabia'],

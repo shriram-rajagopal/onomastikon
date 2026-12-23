@@ -718,6 +718,10 @@ export const FAMILIES: Record<string, { display: string; note?: string }> = {
     display: 'The Ḥabašat family',
     note: 'The Arabian neighbors\' name for the Aksumite highlanders, carved in Sabaic around 200 CE, taken into Ezana\'s titles, and carried by Arabic into every European language as Abyssinia.',
   },
+  saba: {
+    display: 'The Saba family',
+    note: 'The Sabaeans\' own name, s¹bʾ, borrowed by every neighbor who wrote about them: Assyrian Sabaʾ, Hebrew Šĕḇāʾ, Greek Sabaîoi, Latin Sabaei, and Arabic Sabaʾ, differing mainly in how each language handled the first sibilant.',
+  },
 };
 
 export function familyDisplay(slug: string): { display: string; note?: string } {

@@ -245,6 +245,7 @@ export const ENTITY_GEO: Record<string, EntityGeo> = {
   egypt: { kind: 'civ', label: 'Egypt', points: [[31.25, 29.85]] },
   elam: { kind: 'civ', label: 'Elam', points: [[48.25, 32.19]] },
   magan: { kind: 'civ', label: 'Magan', points: [[57.55, 23.35]] },
+  saba: { kind: 'civ', label: 'Saba', points: [[45.34, 15.42]] },
   meluhha: { kind: 'civ', label: 'Meluhha', points: [[68.14, 27.33]] },
   etruscans: { kind: 'civ', label: 'Etruria', points: [[11.70, 42.50]] },
   greece: { kind: 'civ', label: 'Greece', points: [[23.50, 38.30]] },

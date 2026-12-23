@@ -233,7 +233,7 @@ Technical consequences to budget alongside the content: new shelves in the homep
 Regions that were always inside the 3100 BCE window but never made the roadmap; the all-inclusive revision surfaces them. These are peers of Phase 1 material and can interleave with Phase 3 work opportunistically.
 
 ### Civilizations
-- [ ] Saba / Sheba (Sabaic *Sbʾ*; Hebrew *Šəḇāʾ*, Greek *Sabaîoi*; opens Old South Arabian)
+- [x] Saba / Sheba — built 2026-12-23 (civilization, −800 to 275; 7 forms in one new family, saba: Sabaic endonym *s¹bʾ*, Akkadian *Sabaʾ* (Sargon II, Sennacherib 168), Hebrew *Šĕḇāʾ*, Greek *Sabaîoi*, Latin *Sabaei*, Arabic *Sabaʾ*, Syriac *Šḇā*). Gap, keeping the page `developing`: the Geʽez form from Ezana's titulary (RIE 185/185bis), title confirmed but Ethiopic orthography unverified; the Seba doublet and Josephus's *Sabá* stay in prose, pointing at the Meroë page.
 - [ ] Himyar (candidate; may fold into a single South Arabia treatment under the name-thread rule)
 - [ ] Nabataea (Petra's kingdom; Nabataean Aramaic epigraphy plus Greek and Latin)
 - [x] Dilmun (Sumerian and Akkadian attested from the third millennium; Bahrain; built 2026-07-15 with the Tylos/Awāl continuity)
@@ -628,7 +628,7 @@ priority** per the audit.
 ### Civilizations / entities
 - [ ] Kush / Meroë — **highest priority**
 - [ ] Aksum — **highest priority** (already queued in Phase 3 above; listed here for the audit's record)
-- [ ] Saba — **highest priority**
+- [x] Saba — **highest priority** (built 2026-12-23; see Phase 3.5)
 - [ ] Himyar — **highest priority**
 - [ ] Nabataea (with Petra) — **highest priority**
 - [ ] Palmyra — **highest priority**
